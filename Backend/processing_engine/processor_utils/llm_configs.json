@@ -1,0 +1,61 @@
+{
+    "qwen3-vl": {
+        "model": "qwen/qwen3-vl-235b-a22b-thinking",
+        "api_key_name": "NOVITA_KEY",
+        "base_url": "https://api.novita.ai/openai",
+        "default_params": {
+            "max_completion_tokens": 32768,
+            "temperature":0.7
+        }
+    },
+    "gemini-3": {
+        "model": "gemini-3-flash-preview",
+        "api_key_name": "GEMINI_KEY",
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "default_params": {
+            "reasoning_effort":"high"
+        }
+    },
+    "ernie-4.5-vl": {
+        "model": "ernie-4.5-turbo-vl",
+        "api_key_name": "BAIDU_KEY",
+        "base_url": "https://aistudio.baidu.com/llm/lmapi/v3",
+        "default_params": {
+            "extra_body":{
+                "penalty_score": 1,
+                "enable_thinking": true
+            },
+            "max_completion_tokens": 12000,
+            "temperature":0.1,
+            "top_p": 0.8,
+            "frequency_penalty": 0,
+            "presence_penalty": 0
+        }
+    },
+    "molmo-2": {
+        "model": "allenai/molmo-2-8b:free",
+        "api_key_name": "OPEN_ROUTER_KEY",
+        "base_url": "https://openrouter.ai/api/v1",
+        "default_params": {
+            "temperature":0.3
+        }
+    },
+    "glm-4.6v": {
+        "model": "zai-org/glm-4.6v",
+        "api_key_name": "NOVITA_KEY",
+        "base_url": "https://api.novita.ai/openai",
+        "default_params": {
+            "max_completion_tokens": 32768,
+            "temperature":0.7
+        }
+    },
+    "gemma-3": {
+        "model": "google/gemma-3-27b-it",
+        "api_key_name": "NOVITA_KEY",
+        "base_url": "https://api.novita.ai/openai",
+        "default_params": {
+            "max_completion_tokens": 16384,
+            "temperature":0.7
+        }
+    }
+}

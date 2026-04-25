@@ -1,0 +1,33 @@
+# Core Framework & Server
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# LLM & Agent Orchestration
+langchain_core
+langchain_openai
+langgraph
+openai
+
+# Database & Auth
+supabase
+PyJWT
+
+# External Services
+httpx
+redis[hiredis]
+modal
+
+# Data Processing
+pandas
+beautifulsoup4
+PyMuPDF
+pillow
+rapidfuzz
+geopy
+
+# Utilities
+python-dotenv
+click
+pytz
